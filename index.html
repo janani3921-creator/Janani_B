@@ -1,0 +1,180 @@
+## Ready-to-Deploy HTML (index.html)
+
+Here’s a complete, clean, and responsive `index.html` file for **Janani B**, Assistant Professor, Department of English. You can copy this directly into a new repository on GitHub and enable GitHub Pages.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Janani B | Assistant Professor of English</title>
+<meta name="description" content="Academic profile of Janani B, Assistant Professor, Department of English. Specializing in English language & literature, critical thinking, academic writing, literary analysis, and mixed-methods research.">
+<style>
+  :root {
+    --primary: #1f3a5f;
+    --secondary: #4a6fa5;
+    --light: #f4f6f9;
+    --text: #222;
+    --muted: #555;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--light);
+  }
+  header {
+    background: var(--primary);
+    color: white;
+    padding: 2.2rem 1rem;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0 0 0.4rem 0;
+    font-size: 2.2rem;
+    letter-spacing: 0.5px;
+  }
+  header p {
+    margin: 0;
+    font-size: 1.1rem;
+    opacity: 0.95;
+  }
+  nav {
+    text-align: center;
+    background: #e9eef5;
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid #d6deea;
+  }
+  nav a {
+    color: var(--primary);
+    text-decoration: none;
+    margin: 0 0.8rem;
+    font-weight: 600;
+  }
+  nav a:hover {
+    text-decoration: underline;
+  }
+  .container {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 2rem 1rem 3rem;
+  }
+  section {
+    background: white;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  }
+  h2 {
+    margin-top: 0;
+    color: var(--primary);
+    border-bottom: 2px solid var(--secondary);
+    padding-bottom: 0.4rem;
+  }
+  ul {
+    margin: 0.5rem 0 0 1.2rem;
+  }
+  .contact a {
+    color: var(--secondary);
+    text-decoration: none;
+  }
+  .contact a:hover {
+    text-decoration: underline;
+  }
+  footer {
+    text-align: center;
+    padding: 1.2rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+    border-top: 1px solid #d6deea;
+    background: #e9eef5;
+  }
+  @media (min-width: 720px) {
+    header h1 { font-size: 2.6rem; }
+    .container { padding: 2.5rem 1rem 3.5rem; }
+    nav a { margin: 0 1.2rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Janani B</h1>
+  <p>Assistant Professor, Department of English</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#expertise">Expertise</a>
+  <a href="#experience">Experience</a>
+  <a href="#research">Research</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+  <section id="about">
+    <h2>About</h2>
+    <p>A dedicated and analytical English educator with over <strong>12 years of teaching experience</strong> in higher education, specializing in instructing diverse learners in English language and literature. Demonstrates strong expertise in <strong>critical thinking, academic writing, and literary analysis</strong>, with a proven track record as an Assistant Professor.</p>
+    <p>Committed to fostering holistic development among students while contributing to institutional growth through effective teaching, leadership, and research. Skilled in managing multiple responsibilities with a positive and organized approach, motivated to contribute in a faculty position where academic knowledge, research capabilities, and both <strong>qualitative and quantitative methodologies</strong> can be effectively applied.</p>
+  </section>
+
+  <section id="expertise">
+    <h2>Areas of Expertise</h2>
+    <ul>
+      <li>English Language & Literature</li>
+      <li>Literary Analysis & Critical Theory</li>
+      <li>Academic Writing & Research Methodology</li>
+      <li>Critical Thinking & Innovative Pedagogy</li>
+      <li>Qualitative & Quantitative Research Methods</li>
+      <li>Curriculum Design & Student Mentoring</li>
+      <li>Academic Leadership & Institutional Development</li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Teaching Experience</h2>
+    <p><strong>Assistant Professor, Department of English</strong></p>
+    <p>Over 12 years of experience in higher education, teaching undergraduate and postgraduate courses in English literature, language, composition, and research skills. Recognized for creating inclusive, student-centered classrooms that promote analytical inquiry, discussion, and independent thinking.</p>
+  </section>
+
+  <section id="research">
+    <h2>Research & Interests</h2>
+    <p>Research interests include interdisciplinary literary studies, pedagogical innovation in English language education, and the application of mixed-methods research (both qualitative and quantitative approaches) to educational inquiry. Open to academic collaborations, conference presentations, and research projects in literature, curriculum development, and higher education pedagogy.</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>For academic collaborations, research inquiries, or faculty opportunities, please get in touch:</p>
+    <p>Email: <a href="mailto:janani.b@example.com">janani.b@example.com</a> <em>(replace with your actual email)</em></p>
+    <p>LinkedIn: <a href="#" target="_blank" rel="noopener">linkedin.com/in/janani-b</a> <em>(add your profile link)</em></p>
+    <p>Google Scholar / ORCID (optional): <a href="#" target="_blank" rel="noopener">Add your link here</a></p>
+  </section>
+
+</div>
+
+<footer>
+  &copy; <span id="year"></span> Janani B. All rights reserved.
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
+```
+
+### How to Deploy on GitHub
+
+1. **Create a repository** on GitHub (e.g., `janani-b-academic-profile`). You can also use a `username.github.io` repository if you want it at your root GitHub Pages domain.
+2. **Add the file**: Create a file named `index.html` in the repository root and paste the above code. (Replace the placeholder email/LinkedIn/Scholar links with your real ones.)
+3. **Commit & push** to the `main` (or `master`) branch.
+4. **Enable GitHub Pages**: Go to *Settings → Pages → Build and deployment*, select *Deploy from a branch*, choose `main` and `/ (root)`, then save.
+5. **Visit your site**: After a minute, it will be live at `https://<your-username>.github.io/<repository-name>/`.
+
+Would you like me to customize this with your actual email/LinkedIn/ORCID links or tweak the design (colors, add a photo)? If you share those, I’ll provide the updated version.
